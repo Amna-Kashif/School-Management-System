@@ -1,0 +1,38 @@
+/* ==== RESPONSIVE MEDIA QUERY ==== */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2rem;
+  }
+
+  .banner-card {
+    height: 50vh;
+    width: 100%;
+  }
+
+  .navbar-brand {
+    justify-content: flex-start;
+    margin-left: 0;
+  }
+
+  .navbar-toggler {
+    margin-left: auto;
+  }
+
+  .navbar-nav .nav-link:hover {
+    color: var(--primary-color);
+    border-bottom: none;
+  }
+
+  .banner-card .card-img-overlay {
+    padding: 2rem 1rem;
+  }
+
+  .banner-card h1 {
+    font-size: 2rem;
+  }
+
+  .banner-card p.lead {
+    font-size: 1rem;
+    width: 80%;
+  }
+}
